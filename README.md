@@ -53,3 +53,11 @@ Les parties sont enregistrées dans le navigateur de chaque appareil. Personne d
 - `index.html`, `css/`, `js/` : l'appli (`js/store.js` gère l'enregistrement)
 - `vendor/` : React et htm
 - `fonts/` : polices
+
+## Licence
+
+[MIT](LICENSE), © 2026 Evolify : tu peux utiliser, modifier et partager cette appli, même pour un usage commercial, en gardant la mention de licence.
+
+React, htm, les icônes Lucide et les polices Geist et Sofia Sans gardent leur propre licence libre (fichiers `LICENSE-…` dans `vendor/` et `fonts/`).
+
+Les noms des jeux de société appartiennent à leurs éditeurs. Scoreboard compte les points et n'a aucun lien avec eux.
